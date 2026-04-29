@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="navbar">
+  <div class="logo">☕ Coffee</div>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="index.html#menu">Menu</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#footer">Contact</a>
+  </nav>
+
+  <div class="nav-icons">
+    <span onclick="window.location.href='index.html'">🏠</span>
+  </div>
+</header>
+
+<section class="checkout-container">
+
+  <!-- LEFT: ORDER -->
+  <div class="checkout-left">
+    <h3>Your Order</h3>
+
+    <ul id="checkoutItems"></ul>
+
+    <div class="checkout-total">
+      <span>Total</span>
+      <strong>Rp <span id="checkoutTotal"></span></strong>
+    </div>
+  </div>
+
+  <!-- RIGHT: FORM -->
+  <div class="checkout-right">
+    <h3>Customer Details</h3>
+
+    <form id="checkoutForm">
+      <input type="text" placeholder="Nama Lengkap" required>
+      <input type="text" placeholder="Alamat" required>
+      <input type="text" placeholder="No HP" required>
+
+      <button type="submit">Confirm Order</button>
+    </form>
+  </div>
+
+</section>
+
+<script src="checkout.js"></script>
+</body>
+</html>

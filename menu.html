@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu Coffee</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header id="navbar">
+  <div class="logo">☕ ArunaCoffee</div>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#footer">Contact</a>
+  </nav>
+
+  <div class="nav-icons">
+    <span id="cartIcon">🛒 <span id="cartCount">0</span></span>
+  </div>
+</header>
+
+<!-- MENU -->
+<section class="menu" style="margin-top:100px;">
+  <h2>Our Coffee Menu</h2>
+
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://">
+      <h3>Espresso</h3>
+      <p>Rp17.000</p>
+      <button onclick="addToCart('Espresso',17000)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+      <h3>Cappuccino</h3>
+      <p>Rp20.000</p>
+      <button onclick="addToCart('Cappuccino',20000)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096">
+      <h3>Latte</h3>
+      <p>Rp22.000</p>
+      <button onclick="addToCart('Latte',22000)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+      <h3>Matcha</h3>
+      <p>Rp25.000</p>
+      <button onclick="addToCart('Matcha',25000)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+      <h3>Iced Chocolate</h3>
+      <p>Rp22.000</p>
+      <button onclick="addToCart('Iced_Chocolate',22000)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096">
+      <h3>Croissant/h3>
+      <p>Rp17.000</p>
+      <button onclick="addToCart('Croissant',17000)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+      <h3>Mix Platter</h3>
+      <p>Rp45.000</p>
+      <button onclick="addToCart('Mix_Platter',45000)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096">
+      <h3>Cromboloni</h3>
+      <p>Rp25.000</p>
+      <button onclick="addToCart('Cromboloni',25000)">Add</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CART -->
+<div id="cart">
+  <h2>Your Cart</h2>
+  <ul id="cartItems"></ul>
+  <h3>Total: Rp<span id="total">0</span></h3>
+
+  <button onclick="goToCheckout()">Checkout</button>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<div id="overlay"></div>
+
+<!-- SCRIPT (WAJIB DI BAWAH) -->
+<script src="script.js"></script>
+
+</body>
+</html>

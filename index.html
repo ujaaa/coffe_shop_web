@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Shop</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header id="navbar">
+  <div class="logo">☕ ArunaCoffee</div>
+
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#footer">Contact</a>
+  </nav>
+
+  <div class="nav-icons">
+    <span id="cartIcon">🛒 <span id="cartCount">0</span></span>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Fresh Coffee,<br><span>Cozy Place</span></h1>
+    <p>Nikmati kopi terbaik dengan suasana hangat dan nyaman setiap hari.</p>
+
+    <button onclick="window.location.href='menu.html'">Order Now</button>
+    <button onclick="window.location.href='menu.html'">View Menu</button>
+  </div>
+</section>
+
+<!-- BEST SELLER (PREVIEW) -->
+<section class="menu">
+  <h2>Best Seller ☕</h2>
+
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+      <h3>Espresso</h3>
+      <p>Rp17.000</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+      <h3>Cappuccino</h3>
+      <p>Rp20.000</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096">
+      <h3>Latte</h3>
+      <p>Rp22.000</p>
+    </div>
+
+  </div>
+
+  <!-- BUTTON KE MENU -->
+  <button style="margin-top:20px;" onclick="window.location.href='menu.html'">
+    See Full Menu
+  </button>
+</section>
+
+<!-- TESTIMONI -->
+<section class="menu">
+  <h2>What Our Customers Say 💬</h2>
+
+  <div class="menu-grid">
+
+    <div class="card">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p>"Kopinya enak banget, pelayanannya cepet!"</p>
+    </div>
+
+    <div class="card">
+      <p>⭐⭐⭐⭐</p>
+      <p>"Harga terjangkau, rasa premium."</p>
+    </div>
+
+    <div class="card">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p>"Favorite banget buat temen nugas di kost!"</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+  <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096">
+  <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c">
+</section>
+
+<!-- CART -->
+<div id="cart">
+  <h2>Your Cart</h2>
+  <ul id="cartItems"></ul>
+  <h3>Total: Rp<span id="total">0</span></h3>
+
+  <button onclick="goToCheckout()">Checkout</button>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<div id="overlay"></div>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <p>📍 Ciawi Bogor | 🕒 08.00 - 22.00</p>
+  <p>© 2026 ArunaCoffee</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
